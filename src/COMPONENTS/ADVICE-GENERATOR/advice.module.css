@@ -1,0 +1,119 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --mainPadding : 10px ;
+    --textColor : white 
+}
+
+
+
+.container{
+    height: 100vh ;
+    padding: var(--mainPadding );
+    background-color: #013b3d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    text-transform: capitalize;
+    font-style: italic;
+    color: cornflowerblue;
+    padding: 5px;
+    font-weight: 600;
+}
+
+
+
+
+.adviceBox{
+    padding: var(--mainPadding);
+    width: 60%;
+    border: 2px solid #979797;
+    text-align: center;
+    position: relative;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(151, 151, 151, 0.5);
+}
+
+.advice{
+    padding: var(--mainPadding);
+    color: var(--textColor);
+}
+
+
+
+.adviceBox .btn{
+    position: absolute;
+    background-color: #00b478;
+    color: var(--textColor);
+    left: 50%;
+    top: 100%;
+    transform: translate(-50% , -50%);
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    transition: 0.7s all;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.dividerImg{
+    margin: 15px 0px;
+    width: 60%;
+    
+}
+
+
+.adviceBox .btn:hover{
+    box-shadow: 0 0 10px 3px #00b478;
+}
+
+
+
+
+.err{
+    padding: var(--mainPadding);
+    border: 1px solid red;
+    border-radius: 10px;
+    text-align: center;
+    color: var(--textColor);
+}
+
+.err h2{
+    color: rgb(247, 113, 113);
+}
+
+.err button{
+    padding: var(--mainPadding);
+    background-color: red;
+    color: var(--mainColor);
+    margin: 5px 0px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+
+
+
+@media screen and ( max-width : 600px) {
+    .adviceBox {
+        width: 90%;
+    }
+
+    h1{
+        font-size: 16px;
+    }
+}
